@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean -->
+    <bean id="address" class="com.nt.address.Address">
+        <property name="city" value="New Delhi"/>
+        <property name="country" value="India"/>
+    </bean>
+
+    <!-- Person Bean with setter injection -->
+    <bean id="person" class="com.nt.person.Person">
+        <property name="name" value="Divyansh Kumar"/>
+        <property name="address" ref="address"/>
+    </bean>
+
+</beans>
